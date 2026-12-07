@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concorde 001 follow-up: questions and new evidence</title>
+<style>
+:root{--bg:#0d1117;--pan:#131923;--ink:#e6edf3;--dim:#9aa7b4;--edge:#263041;--glb:#ff40aa;--fe:#3cff78;--pln:#468cff;--gold:#ffc428;--sun:#ffec00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans",system-ui,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:40px 24px 90px}
+h1{font:400 50px/1.05 "Bebas Neue",Impact,sans-serif;margin:0 0 6px;letter-spacing:.5px}
+h2{font:400 32px/1.1 "Bebas Neue",Impact,sans-serif;color:#4fc3f7;margin:54px 0 10px;border-top:1px solid var(--edge);padding-top:22px}
+h3{font:400 23px/1.2 "Bebas Neue",Impact,sans-serif;margin:26px 0 8px;letter-spacing:.4px}
+.sub{color:var(--dim);margin:0 0 20px}
+.box{background:var(--pan);border-radius:12px;padding:16px 20px;margin:14px 0}
+.claim{border-left:4px solid var(--dim);padding:6px 0 6px 14px;color:#cfd6de;font-style:italic;margin:10px 0}
+.ans{border-left:4px solid var(--pln);padding:6px 0 6px 14px;margin:10px 0}
+.fix{border-left:4px solid var(--gold);padding:6px 0 6px 14px;margin:10px 0}
+figure{margin:16px 0}
+figure img{max-width:100%;border-radius:6px;border:1px solid var(--edge)}
+figcaption{color:var(--dim);font-size:14px;margin-top:6px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--edge)}
+th{color:var(--dim);font-weight:400}
+td.n{font-family:"JetBrains Mono",monospace;text-align:right}
+.math{font:15px/1.8 "JetBrains Mono",monospace}
+.g{color:var(--glb)} .d{color:var(--fe)} .p{color:var(--pln)} .au{color:var(--gold)}
+q{color:#ffe9a8}
+.src{color:var(--dim);font-size:14px}
+ol,ul{padding-left:22px} li{margin:4px 0}
+.toc a{color:#4fc3f7;text-decoration:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style></head><body><main>
+
+<h1>Concorde 001 follow-up: questions and new evidence</h1>
+<p class="sub">Follow-up to <i>The Mutually Exclusive Eclipse Shadow Race</i> (Concorde 001, 30 June 1973). Answers to questions raised in replies to the video, with new evidence: a 1975 ground-observation paper, the 1973 film, and the scripts in this repository. Aether Cosmology Research Group, December 2026.</p>
+
+<div class="box toc">
+<b>Contents</b>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#curve">The shadow's speed is a curve, not one number</a></li>
+<li><a href="#mach">Mach 2.05 and 544 m/s: airspeed against ground speed </a></li>
+<li><a href="#650">Where "650" comes from </a></li>
+<li><a href="#atar">Independent ground timing: Atar, Mauritania (Mori and Ganeko, 1975)</a></li>
+<li><a href="#radius">The Earth-radius test: the flight fixes the size too</a></li>
+<li><a href="#watson">Point by point: is this an independent test?</a></li>
+<li><a href="#ryan">Canals and direct measurement</a></li>
+<li><a href="#flights">Later eclipse-chase flights and data leads</a></li>
+<li><a href="#fixes">Errata for the video</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</div>
+
+<h2 id="summary">1 · Summary</h2>
+<ul>
+<li><b>The shadow's speed changes along the path.</b> On the sphere it falls from 713 m/s at 10:53 to a minimum of <span class="g">602.6 m/s (2,169.5 km/h)</span> at 11:35 UT, then rises again. The 11:35 minimum is 211 km/h faster than Concorde's 544 m/s. The 1973 film says "about 200 km/h". We derived ours; we did not input the film's figure.</li>
+<li><b>"650 m/s" and "200 km/h faster" are both on the same curve.</b> 650 m/s is the shadow at about 11:06 and 12:04. No 1973 source we found gives 650 m/s. A Concorde eclipse broadcast says "650 miles an hour faster than us", which is mph and a later passenger flight.</li>
+<li><b>A commenter is right that Mach 2.05 in standard air is about 590 to 605 m/s.</b> 544 m/s is Beckman's ground speed. Our narration said "Mach 2.05, or 544 m/s" as if they were the same speed. The 1973 film itself says the winds were against the aircraft. The timing maths used ground speed throughout, so the result stands.</li>
+<li><b>New independent evidence:</b> a Japanese team timed 2nd and 3rd contact at Atar, Mauritania, to about a second from a satellite-fixed site. Espenak's elements reproduce their contacts to within 1 to 3 s.</li>
+<li><b>The flight fixes the size of the globe as well as its shape.</b> The elements are in Earth radii. At R = 6,371 km the model gives 73 min against 74 measured; 5% smaller gives 143 min, 5% larger 51 min.</li>
+</ul>
+
+<h2 id="curve">2 · The shadow's speed is a curve, not one number</h2>
+<figure><img src="img/shadow_speed_curve.png" alt="Shadow speed along the track, sphere and disc">
+<figcaption>Shadow speed over the ground from Espenak's Besselian elements, positions 20 s apart. Pink: sphere. Green: disc. Blue: Concorde's 544 m/s ground speed. Gold squares: where the sphere curve passes 650 m/s.</figcaption></figure>
+
+<table>
+<tr><th>Time (UT)</th><th>Shadow, sphere</th><th>Note</th></tr>
+<tr><td>10:53</td><td class="n">713 m/s</td><td>Concorde enters totality</td></tr>
+<tr><td>11:06</td><td class="n">650 m/s</td><td></td></tr>
+<tr><td>11:35</td><td class="n">602.6 m/s (2,169.5 km/h)</td><td>Slowest point, 19.1°N. 211 km/h faster than Concorde</td></tr>
+<tr><td>12:04</td><td class="n">650 m/s</td><td></td></tr>
+<tr><td>12:07</td><td class="n">about 655 m/s</td><td>Concorde leaves totality</td></tr>
+</table>
+
+<h3>Why it changes: the shadow-axis drift against the ground</h3>
+<ul>
+<li>The <b>shadow axis</b> moves across the fundamental plane at a nearly steady rate. In Espenak's elements that rate is dx/dt = 0.57547 and dy/dt = −0.09466 Earth radii per hour: the Moon falling behind the Sun.</li>
+<li>The <b>Sun's daily motion</b>, dμ/dt = 14.9994° per hour, swings the axis west over the ground and partly cancels the Moon's eastward lag.</li>
+<li>Where the axis meets the ground, the <b>angle</b> matters. Near the ends of the path the Sun is low, the shadow lands at a slant and sweeps the ground fast. Near the middle the Sun is high, the axis meets the ground squarely, and the shadow is slowest.</li>
+<li>The flight was planned through the middle, where the shadow is slowest and an aircraft stays in longest.</li>
+</ul>
+
+<h3>How it was derived (all on screen in the video, 2:15 to 2:55)</h3>
+<div class="math">
+x = x₀ + (dx/dt) t,  y = y₀ + (dy/dt) t,  μ = μ₀ + (dμ/dt) t<br>
+ground point (φ, λ) where ξ = x, η = y, with H = μ + λ<br>
+<span class="g">sphere: d = R · arccos(sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos(λ₂ − λ₁)) = 12.053 km in 20 s → 2,169.5 km/h</span><br>
+<span class="d">disc: ρ = R(π/2 − φ), X = ρ sin λ, Y = ρ cos λ, d = √(ΔX² + ΔY²) = 15.576 km in 20 s → 2,803.6 km/h</span>
+</div>
+<div class="box">1973 film (Dassonville), short version, about 1:44: <q>« L'avion vole à sa vitesse maximale, Mach 2,05, soit environ 200 km/h de moins que la vitesse de l'ombre. »</q> ("The aircraft flies at its top speed, Mach 2.05, about 200 km/h less than the speed of the shadow.")</div>
+
+<h2 id="mach">3 · Mach 2.05 and 544 m/s: airspeed against ground speed</h2>
+<div class="claim">A commenter: "Mach 2.05 at 17,000 meters isn't 544 m/s. It's 590."</div>
+<div class="ans">
+<p><b>He is right about the physics.</b> Mach is speed through the air. In the standard atmosphere at 11 to 20 km (216.65 K, −56.5°C) the speed of sound is 295.1 m/s, so Mach 2.05 is 604.9 m/s through the air.</p>
+<p><b>544 m/s is a ground speed.</b> Beckman et al. (1973) give "Mach 2.05" and, separately, "maximum ground speed held throughout: 544 m/s". The gap is air temperature and wind. The 1973 film says it directly:</p>
+<p><q>« Déjà les vents sont contraires et suffisants pour réduire la totalité à moins des 80 minutes espérées. »</q> ("The winds are already against us, enough to cut totality below the hoped-for 80 minutes.")</p>
+<p><b>What it changes:</b> nothing in the timing maths, which used 544 m/s as ground speed throughout. For a shadow crossing the ground, ground speed is the right input.</p>
+</div>
+
+
+<table>
+<tr><th>Mach conversion</th><th>m/s per Mach</th><th>Sphere: keep pace</th><th>Disc: keep pace</th><th>Disc: 74 min leg</th></tr>
+<tr><td>Flight's own ratio (544 ÷ 2.05, ground speed per Mach on the day)</td><td class="n">265.4</td><td class="n">2.27</td><td class="n">2.93</td><td class="n">2.65</td></tr>
+<tr><td>Standard air at 11 to 20 km (−56.5°C)</td><td class="n">295.1</td><td class="n">2.04</td><td class="n">2.64</td><td class="n">2.38</td></tr>
+</table>
+<p>Either way the disc needs more than Concorde's certified cruise limit (Mach 2.04, Heritage Concorde) and more than the fastest Concorde ever flew (Mach 2.23, March 1974, Duxford Aviation Society).</p>
+
+<h3>Answer</h3>
+<div class="box">Good catch, you're right. In standard air at 17 km, Mach 2.05 is about 590 to 605 m/s through the air. Our wording blurred two numbers. Beckman et al. (Nature, 1973) give Mach 2.05 and, separately, "maximum ground speed held throughout: 544 m/s". In the narration I said "Mach 2.05, or 544 m/s", as if they were the same speed, and the Mach card used 544 ÷ 2.05 as a conversion without saying it's ground speed. The difference is that day's air temperature and wind. The timing maths already used 544 m/s as ground speed, so 73 vs 18 min and the 703 m/s leg stand. Using your figure, the disc still needs about Mach 2.4 to fly the measured leg and about 2.6 to keep pace, both above Concorde's 2.04 limit.</div>
+
+<h2 id="650">4 · Where "650" comes from</h2>
+<div class="claim">A commenter: "The French aviation historical dossier gives us two statements: the predicted lunar shadow speed was 650 metres per second; the later account says the shadow travelled 200 km/h faster than Concorde. Which one are you using?"</div>
+<div class="ans">
+<p><b>Neither is an input.</b> The shadow speed is derived from Espenak's elements and changes along the path (section 2). Both of his figures sit on the same curve: 650 m/s at about 11:06 and 12:04, and "about 200 km/h faster" at the 11:35 minimum, where we get 211 km/h.</p>
+<p><b>The "dossier":</b> searched in English and French (INA, Xavier Jubier, the Montreal Planetarium, aviation press). No source gives 650 m/s or 2,340 km/h for 1973. The closest published figure is the Montreal Planetarium's umbra speed of "at least 2,162 km/h" (600.6 m/s), which matches our 11:35 minimum.</p>
+<p><b>A likely origin:</b> a Concorde eclipse broadcast in our source folder (<span class="src">Y-L0eRgzxE0</span>) says <q>"As we chase the total eclipse of the sun, it's still going 650 miles an hour faster than us… our hundred passengers will get the opportunity to swap seats."</q> That is <b>650 mph</b>, from a passenger flight, not the 1973 science flight. The flight date is not yet confirmed (likely 1999).</p>
+</div>
+
+<div class="box"><b>Other published speeds found:</b> Montreal Planetarium: umbra "at least 2,162 km/h"; Concorde "entered the Moon's shadow at 2,519 km/h" at 10:53:14 (700 m/s, too fast for a ground speed, probably an airspeed or an error). Xavier Jubier: "Mach 2 (more than 2,200 km/h)". Press: "over 2,000 km/h", "2,100 km/h".</div>
+
+<h2 id="atar">5 · Independent ground timing: Atar, Mauritania</h2>
+<p>Mori, T., &amp; Ganeko, Y. (1975). Observation of the 1973 solar eclipse in Mauritania. <i>Report of Hydrographic Researches</i>, 11, 43–52. Astronomical Division, Hydrographic Department (Japan). Full PDF: <a href="https://www1.kaiho.mlit.go.jp/kenkyu/report/rhr11/rhr11-03.pdf" style="color:#4fc3f7">www1.kaiho.mlit.go.jp/kenkyu/report/rhr11/rhr11-03.pdf</a>.</p>
+<figure><img src="img/c_abstract.png" alt="Mori and Ganeko abstract"><figcaption>p. 43. Contact times at Atar were observed by filming the flash spectra. Observed minus calculated position of the Moon: +0.39″ ± 0.02″ and +0.43″ ± 0.13″.</figcaption></figure>
+<figure><img src="img/c_site.png" alt="Site position from satellite Doppler"><figcaption>p. 45. The site was fixed by Doppler observations of 84 passes of 6 satellites (Navy Navigation Satellite System): φ = 20°30′17.70″N, λ = 346°57′11.29″E (13°02′48.71″W), H = 278.0 m. Latitude and longitude were also checked by astronomical observations on 4 nights. Clocks were kept on WWV radio time signals (p. 44).</figcaption></figure>
+<figure><img src="img/c_predict.png" alt="Predicted contacts at Atar"><figcaption>p. 46. Predicted 2nd contact 10:44:12.27 UTC, 3rd contact 10:50:19.09 UTC.</figcaption></figure>
+<figure><img src="img/c_table2.png" alt="Table 2, 3rd contact observations"><figcaption>p. 49, Table 2. The observed 3rd-contact times around the Moon's limb fall at 10:50:16.7 to 10:50:21.4 UTC. Flash spectra were filmed at 14.5 frames a second from 10:43:55 to 10:44:40 (2nd) and 10:49:55 to 10:50:43 (3rd) (p. 44).</figcaption></figure>
+
+<table>
+<tr><th>Atar, 30 June 1973</th><th>2nd contact (UT)</th><th>3rd contact (UT)</th><th>Totality</th></tr>
+<tr><td>Mori and Ganeko, prediction for the site</td><td class="n">10:44:12.27</td><td class="n">10:50:19.09</td><td class="n">6 min 06.8 s</td></tr>
+<tr><td>Mori and Ganeko, observed (3rd contact limb points)</td><td class="n"></td><td class="n">10:50:16.7 to 10:50:21.4</td><td></td></tr>
+<tr><td>Our method: Espenak's elements, same site</td><td class="n">10:44:15.4</td><td class="n">10:50:18.3</td><td class="n">6 min 02.9 s</td></tr>
+</table>
+<p><b>What it shows:</b> an independent team, at a site fixed by satellite and stars, timed the shadow's arrival and departure on the ground. The published elements we use reproduce those times to within 1 to 3 s. Our calculation leaves out the site height (278 m) and the Moon's limb profile, which accounts for seconds. The shadow's latitude, longitude and time are measured, not only modelled. Atar is also the ground site on our route map and KML.</p>
+
+<h2 id="radius">6 · The Earth-radius test: the flight fixes the size too</h2>
+<p>The Besselian elements give positions and the umbra in <b>Earth radii</b>. R is the only thing that turns them into kilometres. So the shadow's ground speed and the umbra width both scale with R, and the time Concorde stays in totality depends strongly on it.</p>
+<figure><img src="img/radius_scaling.png" alt="Totality against globe radius"><figcaption>Concorde at 544 m/s: time in totality at the slowest point against the radius of the globe. Only R near 6,371 km gives the measured 74 minutes.</figcaption></figure>
+<table>
+<tr><th>Globe</th><th>R</th><th>Shadow, slowest</th><th>Umbra</th><th>Concorde in totality</th></tr>
+<tr><td>20% smaller</td><td class="n">5,097 km</td><td class="n">482 m/s</td><td class="n">206 km</td><td>Never overtaken</td></tr>
+<tr><td>10% smaller</td><td class="n">5,734 km</td><td class="n">542 m/s</td><td class="n">232 km</td><td>Never overtaken</td></tr>
+<tr><td>5% smaller</td><td class="n">6,052 km</td><td class="n">573 m/s</td><td class="n">245 km</td><td class="n">143 min</td></tr>
+<tr><td><b>Measured size</b></td><td class="n"><b>6,371 km</b></td><td class="n"><b>603 m/s</b></td><td class="n"><b>257 km</b></td><td class="n"><b>73 min</b> (measured 74)</td></tr>
+<tr><td>5% larger</td><td class="n">6,690 km</td><td class="n">633 m/s</td><td class="n">270 km</td><td class="n">51 min</td></tr>
+<tr><td>10% larger</td><td class="n">7,008 km</td><td class="n">663 m/s</td><td class="n">283 km</td><td class="n">40 min</td></tr>
+<tr><td>20% larger</td><td class="n">7,645 km</td><td class="n">723 m/s</td><td class="n">309 km</td><td class="n">29 min</td></tr>
+</table>
+<p>Break-even: at R = 5,751 km the slowest shadow equals 544 m/s, and below that Concorde is never overtaken. This scales the published elements' Earth-radius units directly; a full re-run on a resized ellipsoid moves the track a little but keeps the pattern.</p>
+
+<h2 id="watson">7 · Point by point: is this an independent test?</h2>
+
+<div class="claim">1. "Your calculations use published Besselian elements… That may be a useful mathematical exercise, but it is a reconstruction based on the assumptions and inputs of the model, not an independent measurement of what actually happened."</div>
+<div class="ans">The test is a published prediction against measured outcomes, and the measurements are independent. Beckman et al. (Nature, 1973): 544 m/s ground speed held, 74 min of totality, the umbra met within 5 s of the planned times after 45 min of flight. Mori and Ganeko (1975): 2nd and 3rd contact timed at Atar from a satellite-fixed site, with the Moon within 0.4″ of its predicted place; the elements reproduce their contacts to 1 to 3 s (section 5).</div>
+
+<div class="claim">2. "I have not yet located a complete, time-stamped record of Concorde's actual positions, headings and ground speeds, nor a coordinated series of independent ground observations recording the shadow's geographical position as it moved."</div>
+<div class="ans">Ground observations exist: Atar above, and stations in Mali, Niger and Kenya (Lake Turkana, an NSF expedition). For the aircraft: Beckman's published ground speed and contact times; the film's time-stamped narration (10:08 take-off, 10:30 Mach 2, 10:53 second contact, "exactly at the predicted point in latitude and longitude, to about a second"); Léna's book on the flight (Springer, 2015). A full flight-data-recorder log has not been found yet.</div>
+
+<div class="claim">3. "You most definitely are using the Gleason map… Showing that a calculated route or shadow path does not fit that particular projection does not demonstrate that the same event could not be represented on a different topographical plain."</div>
+<div class="ans">The disc is not Gleason's map. It is defined by formula, ρ = R(π/2 − φ), the north-pole azimuthal equidistant projection (Snyder, 1987), which keeps every north-south distance. The tropic argument needs no particular map: on any disc centred on the north pole, the southern tropic lies outside the northern one, so it is longer. A different plane has to state its distances before it can be tested.</div>
+
+<div class="claim">4. "Converting positions derived from a spherical astronomical model into latitude and longitude, and then plotting or measuring them on another map, does not independently establish that the underlying spherical model is correct. The starting assumptions are still embedded."</div>
+<div class="ans">Both maps receive identical latitudes, longitudes and times. Latitude and longitude are observed quantities (star altitudes and clocks); Atar's were fixed by satellite and checked by stars, and the shadow arrived there when predicted. The one thing that differs between the maps is the distance between two points, which is what's tested. And the Earth-radius test (section 6) shows the measured flight fixes R as well.</div>
+
+<div class="claim">5. "Any alternative flat model must be defined precisely enough to make predictions that can be tested before you make assumptions that it can't be done on one."</div>
+<div class="ans">Agreed, and it cuts both ways. The disc tested is the only one we know that is defined in numbers and keeps north-south distances. Give a defined layout with distances and it goes through the same steps. The scripts are public: github.com/AlanSpaceAudits/concorde-1973-eclipse.</div>
+
+<h2 id="ryan">8 · Canals and direct measurement</h2>
+<div class="claim">"There is not one direct measurement that the surface of calm water curves in any way… a canal drops by 6 feet over three miles… What we actually have is two unknowns: the shape of the earth by direct measurement, and the actual position of the celestial object… I strongly suspect it is not a globe of the size we are taught."</div>
+<div class="ans">
+
+<ul>
+<li>Drop over distance against a level line is an <b>extrinsic</b> measurement. Intrinsic curvature comes from the interior angles of triangles, which is what 300 years of geodetic surveying measured.</li>
+<li>The 1879 Spain-Algeria quadrilateral, sides of about 210 to 270 km over the Mediterranean: every triangle closes 45″ to 70″ over 180°.</li>
+<li>Celestial navigation and the celestial theodolite work use angles and time only. The 3D positions of the bodies are not needed; the bodies return to the zenith on their sidereal period.</li>
+<li>A globe of a different size would change the ground speeds derived per latitude. The flight could not have held the shadow at the speed it did (section 6 makes this numeric).</li>
+</ul>
+
+</div>
+
+<h2 id="flights">9 · Later eclipse-chase flights and data leads</h2>
+<table>
+<tr><th>Date</th><th>Flight</th><th>What is known</th></tr>
+<tr><td>11 Aug 1999</td><td>Three Concordes (two British, one French), passengers</td><td>About 4 to 5 min of totality on board, against 2 min 23 s at best on the ground. Concorde's last eclipse flight; a 2001 flight was cancelled after the 2000 crash. Speeds and tracks not yet found.</td></tr>
+<tr><td>Nov 2013</td><td>Falcon 7X from Bermuda</td><td>Intercepted the shadow head-on at about 13,500 km/h closing speed (Xavier Jubier).</td></tr>
+<tr><td>21 Aug 2017</td><td>NASA WB-57s at 50,000 ft; Alaska Airlines special; many airliners</td><td>Tracked live by Flightradar24.</td></tr>
+<tr><td>8 Apr 2024</td><td>NASA WB-57s; Delta and Southwest path flights</td><td>ADS-B records exist.</td></tr>
+<tr><td>Polar flights</td><td>Charters at Mach 0.85</td><td>175 s of totality (AMNH).</td></tr>
+</table>
+<div class="fix"><b>Next step:</b> pull ADS-B tracks (time-stamped positions and ground speeds from ground receivers) for a 2017 or 2024 eclipse flight and test them against Espenak's predicted shadow, the same way as Concorde. That answers point 2 directly with a public, time-stamped record. Also worth getting: Léna (2015) for the Concorde flight log, and the Lake Turkana (NSF) and other 1973 station reports for more ground contact times.</div>
+
+<h2 id="fixes">10 · Errata for the video</h2>
+<div class="fix"><ol>
+<li>The narration says "Mach 2.05, or 544 m/s". 544 m/s is the ground speed; Mach 2.05 through standard air is about 605 m/s (section 3). The timing calculations use the ground speed.</li>
+<li>The Mach card's ratio (544 m/s ÷ 2.05 = 265.4 m/s) is ground speed per Mach on the day, including that day's wind and air temperature. The standard-air figures are in the section 3 table.</li>
+<li>The narration in the "same leg" scene says 2,414 km; the correct figure is 2,415 km (544 m/s × 4,440 s).</li>
+</ol></div>
+
+<h2 id="sources">11 · Sources</h2>
+<ul class="src">
+<li>Beckman, J., Begot, J., Charvin, P., Hall, D., Lena, P., Soufflot, A., Liebenberg, D., &amp; Wraight, P. (1973). Eclipse flight of Concorde 001. Nature, 246, 72-74. https://doi.org/10.1038/246072a0</li>
+<li>Dassonville, G. (Dir.). (1973). Éclipse 1973 [Film]. Service du Film de Recherche Scientifique.</li>
+<li>Duxford Aviation Society. (n.d.). BAC/Aerospatiale Concorde 101 (1971). British Airliner Collection. https://www.britairliners.org/airliner/concorde-101-1921/</li>
+<li>Espenak, F. (n.d.). Total solar eclipse of 1973 Jun 30. EclipseWise. https://eclipsewise.com/solar/SEprime/1901-2000/SE1973Jun30Tprime.html</li>
+<li>Heritage Concorde. (n.d.). Airframe performance. https://www.heritageconcorde.com/airframe-performance</li>
+<li>Jubier, X. (n.d.). Concorde 001: Éclipse totale de Soleil du 30 juin 1973. http://xjubier.free.fr/site_pages/solar_eclipses/TSE_19730630_Concorde001.html</li>
+<li>Léna, P. (2015). Racing the Moon's shadow with Concorde 001 (S. Lyle, Trans.). Cham: Springer. https://doi.org/10.1007/978-3-319-21729-1</li>
+<li>Meeus, J. (1989). Elements of solar eclipses 1951-2200. Richmond, VA: Willmann-Bell.</li>
+<li>Montreal Planetarium (Espace pour la vie). (2023, June 13). The day Concorde chased a solar eclipse. https://www.espacepourlavie.ca/blogue/en/day-concorde-chased-a-solar-eclipse</li>
+<li>Mori, T., &amp; Ganeko, Y. (1975). Observation of the 1973 solar eclipse in Mauritania. Report of Hydrographic Researches, 11, 43-52. https://www1.kaiho.mlit.go.jp/kenkyu/report/rhr11/rhr11-03.pdf</li>
+<li>NOAA, NASA, &amp; USAF. (1976). U.S. Standard Atmosphere, 1976. Washington, DC: U.S. Government Printing Office.</li>
+<li>Snyder, J. P. (1987). Map projections: A working manual (U.S. Geological Survey Professional Paper 1395). Washington, DC: U.S. Government Printing Office.</li>
+<li>Scripts and data: this repository.</li>
+</ul>
+</main></body></html>

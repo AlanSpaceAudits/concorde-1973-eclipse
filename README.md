@@ -31,6 +31,10 @@ Concorde limits: certified cruise limit Mach 2.04 (Heritage Concorde); fastest a
 5. **Time in totality.** On the ground, T = D ÷ v_shadow. In the aircraft, T = D ÷ (v_shadow − v_plane).
 6. **Mach.** Speeds are turned into Mach with the flight's own ratio: 544 m/s at Mach 2.05, so 265.4 m/s per Mach.
 
+## Follow-up
+
+[`followup/concorde_followup_questions_and_evidence.html`](followup/concorde_followup_questions_and_evidence.html): answers to questions raised about the video. The shadow's speed along the path, Mach against ground speed, where a quoted "650" figure comes from, independent ground contact timings at Atar, Mauritania (Mori & Ganeko, 1975) reproduced from the same elements to 1 to 3 s, and the Earth-radius test. [View it online](https://htmlpreview.github.io/?https://github.com/AlanSpaceAudits/concorde-1973-eclipse/blob/main/followup/concorde_followup_questions_and_evidence.html).
+
 ## Files
 
 | File | What it is |
@@ -54,6 +58,7 @@ The Besselian elements, published widths and greatest-eclipse data are Fred Espe
 - Duxford Aviation Society. (n.d.). BAC/Aerospatiale Concorde 101 (1971). British Airliner Collection. https://www.britairliners.org/airliner/concorde-101-1921/
 - Espenak, F. (n.d.). Total solar eclipse of 1973 Jun 30. EclipseWise. https://eclipsewise.com/solar/SEprime/1901-2000/SE1973Jun30Tprime.html (and the pages for the other ten eclipses in `besselian_elements.json`)
 - Heritage Concorde. (n.d.). Airframe performance. https://www.heritageconcorde.com/airframe-performance
+- Mori, T., & Ganeko, Y. (1975). Observation of the 1973 solar eclipse in Mauritania. Report of Hydrographic Researches, 11, 43-52. https://www1.kaiho.mlit.go.jp/kenkyu/report/rhr11/rhr11-03.pdf
 - Meeus, J. (1989). Elements of solar eclipses 1951-2200. Richmond, VA: Willmann-Bell.
 - National Imagery and Mapping Agency. (2000). Department of Defense World Geodetic System 1984 (NIMA TR8350.2, 3rd ed.).
 - Snyder, J. P. (1987). Map projections: A working manual (U.S. Geological Survey Professional Paper 1395). Washington, DC: U.S. Government Printing Office.
